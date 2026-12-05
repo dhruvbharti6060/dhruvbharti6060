@@ -21,7 +21,7 @@
 
 ### 🎯 How I build
 
-- **Solve a real annoyance.** Each tool started as a problem I'd hit, not a demo.
+- **Solve a real, everyday problem,** not build a demo.
 - **Safe by default.** Dry runs, verification and no surprises.
 - **Private by design.** No tracking, no servers where none are needed.
 - **Zero or minimal dependencies,** tested in CI on macOS, Linux and Windows.
