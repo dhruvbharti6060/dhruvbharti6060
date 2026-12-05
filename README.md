@@ -2,8 +2,7 @@
 
 # Hi, I'm Dhruv 👋
 
-**I build small, dependable open-source tools for developers building for India.**
-Payments, numbers, identifiers: the boring bits every Indian app needs and keeps rewriting.
+**I build free, open-source tools that fix everyday problems: privacy, disk space, and AI coding agents.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvbharti6060-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvbharti6060/)
 
@@ -11,22 +10,22 @@ Payments, numbers, identifiers: the boring bits every Indian app needs and keeps
 
 ---
 
-### 🧰 Open-source projects
+### 🧰 Projects
 
-| Project | What it does | Stack |
+| | Project | What it does |
 |---|---|---|
-| [**upi-link**](https://github.com/dhruvbharti6060/upi-link) | Build, parse and validate UPI payment links and QR codes. Includes a CLI and a [free online UPI QR generator](https://dhruvbharti6060.github.io/upi-link/). | TypeScript |
-| [**lakh**](https://github.com/dhruvbharti6060/lakh) | Indian number formatting: `1,23,45,678`, `₹1.25 Cr`, "Rupees One Lakh Only" for invoices, and parsing `"1.5 crore"`. Zero dependencies. | TypeScript |
-| [**indian-validators**](https://github.com/dhruvbharti6060/indian-validators) | Validate PAN, GSTIN (real checksum), IFSC, Aadhaar (Verhoeff), PIN, mobile, UPI ID and vehicle numbers. Zero dependencies, with a CLI. | Python |
-| [**apno-ki-aawaaz**](https://github.com/dhruvbharti6060/apno-ki-aawaaz) | Voice-first family messages, memories and reminders in 11 Indian languages. [Live demo](https://apno-ki-aawaaz.vercel.app) | JavaScript |
+| 📸 | [**photoscrub**](https://github.com/dhruvbharti6060/photoscrub) · [**open the app →**](https://dhruvbharti6060.github.io/photoscrub/) | Your photos hide your GPS location, phone model and more. See it and remove it before you share, with no quality loss and no uploads. Works offline. |
+| 🤖 | [**agentlint**](https://github.com/dhruvbharti6060/agentlint) | ESLint for AI agent instructions. Catches broken paths, renamed scripts, leaked API keys and drift in `AGENTS.md`, `CLAUDE.md`, `.cursorrules` and Copilot files. CLI + GitHub Action. |
+| 🧹 | [**devsweep**](https://github.com/dhruvbharti6060/devsweep) | Get gigabytes back: finds `node_modules`, `target`, `.venv`, `Pods`, `.gradle`, `build` and 30+ other regenerable folders across all your projects, and deletes only what you choose. |
+| 🗣️ | [**apno-ki-aawaaz**](https://github.com/dhruvbharti6060/apno-ki-aawaaz) · [demo](https://apno-ki-aawaaz.vercel.app) | Voice-first family messages and reminders in 11 Indian languages. Hackathon project. |
 
 ### 🎯 How I build
 
-- **Correct before clever:** real checksums and real edge cases, not a regex copied from a forum.
-- **Zero or minimal dependencies,** so they're easy to audit and safe to adopt.
-- **Tested in CI** on every supported runtime version.
-- **Docs you can copy-paste,** with recipes for common frameworks.
+- **Solve a real annoyance.** Each tool started as a problem I'd hit, not a demo.
+- **Safe by default.** Dry runs, verification and no surprises.
+- **Private by design.** No tracking, no servers where none are needed.
+- **Zero or minimal dependencies,** tested in CI on macOS, Linux and Windows.
 
 ### 🤝 Contribute
 
-Issues and PRs are welcome on every repo. If one of these saved you time, a ⭐ helps other developers find it.
+Issues and PRs are welcome on every repo. If one of these saved you time, a ⭐ helps others find it.
